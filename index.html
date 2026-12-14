@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigan Ibrahimi | AI Automation for Businesses</title>
+<meta name="description" content="AI automations that answer leads, sort customer messages and report on ads. Try them live.">
+<style>
+  :root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--brand:#2563eb;--brand2:#1e40af;--ok:#16a34a;--bad:#dc2626;--warn:#b45309}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:var(--brand);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav b{font-size:17px}
+  nav .links a{margin-left:22px;color:var(--ink);font-size:14px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;border:0;cursor:pointer}
+  .btn:hover{background:var(--brand2)}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn:disabled{opacity:.6;cursor:wait}
+  header{background:linear-gradient(180deg,#eff6ff,#fff);padding:84px 0 70px}
+  header h1{font-size:44px;line-height:1.15;max-width:760px;letter-spacing:-.5px}
+  header p{font-size:19px;color:var(--muted);max-width:640px;margin:18px 0 28px}
+  .pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .pill{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:13px;color:var(--muted)}
+  section{padding:70px 0;border-top:1px solid var(--line)}
+  h2{font-size:30px;margin-bottom:8px;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin-bottom:34px;max-width:680px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff}
+  .card h3{font-size:17px;margin:8px 0 6px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .emoji{font-size:26px}
+  .demo{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin-top:8px}
+  .panel{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg)}
+  .panel h4{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin-bottom:14px}
+  label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+  input,select,textarea{width:100%;padding:10px 11px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff}
+  textarea{min-height:86px;resize:vertical}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .result{min-height:260px}
+  .empty{color:var(--muted);font-size:14px;padding:40px 10px;text-align:center}
+  .tag{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+  .kv{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .kv span:first-child{color:var(--muted)}
+  .reply{background:#fff;border:1px solid var(--line);border-radius:8px;padding:13px;font-size:14px;margin-top:14px;white-space:pre-wrap}
+  .note{font-size:12px;color:var(--muted);margin-top:12px}
+  .score{font-size:42px;font-weight:800}
+  .flow{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+  .flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 10px;font-size:12.5px;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+  th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#f1f5f9;font-size:12px;color:var(--muted)}
+  .spin{display:inline-block;width:15px;height:15px;border:2px solid #cbd5e1;border-top-color:var(--brand);border-radius:50%;animation:s .8s linear infinite;vertical-align:-2px;margin-right:8px}
+  @keyframes s{to{transform:rotate(360deg)}}
+  .steps{counter-reset:n;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .steps div{border-left:3px solid var(--brand);padding:4px 0 4px 14px}
+  .steps b{display:block;margin-bottom:4px}
+  .steps p{color:var(--muted);font-size:14px}
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .cta{background:var(--ink);color:#fff;text-align:center;border-radius:16px;padding:54px 24px}
+  .cta p{color:#cbd5e1;margin:10px 0 24px}
+  footer{padding:30px 0;color:var(--muted);font-size:13px;text-align:center}
+  @media(max-width:820px){header h1{font-size:32px}.grid3,.demo,.steps,.about,.row{grid-template-columns:1fr}nav .links a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Vigan Ibrahimi</b>
+  <div class="links">
+    <a href="#demos">Live demos</a>
+    <a href="#how">How I work</a>
+    <a href="#about">About</a>
+    <a class="btn" href="#contact" style="padding:8px 14px;font-size:14px;margin-left:22px">Book a call</a>
+  </div>
+</div></nav>
+
+<header><div class="wrap">
+  <h1>AI automations that answer your leads, sort your messages and report on your ads.</h1>
+  <p>I build automations for small and mid-size businesses with n8n and AI. Don't take my word for it: every project below is live, so you can try it yourself.</p>
+  <a class="btn" href="#demos">Try the live demos ↓</a>
+  <a class="btn ghost" href="#contact" style="margin-left:8px">Book a free call</a>
+  <div class="pills">
+    <span class="pill">⚡ Leads answered in seconds</span>
+    <span class="pill">📊 Reports without manual work</span>
+    <span class="pill">💬 Customer messages sorted by AI</span>
+    <span class="pill">🧑‍💼 A human stays in control</span>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>Problems I solve</h2>
+  <p class="sub">Most businesses don't lose money on bad products. They lose it on slow replies, forgotten follow-ups and hours of copy-paste work.</p>
+  <div class="grid3">
+    <div class="card"><div class="emoji">🏃</div><h3>Leads go cold</h3><p>A lead that waits a day for a reply calls your competitor. AI scores every lead, replies right away and sends it to the right person.</p></div>
+    <div class="card"><div class="emoji">💬</div><h3>Messages pile up</h3><p>Questions, complaints and spam under your ads or in your inbox. AI sorts them, drafts a reply, and you click to send.</p></div>
+    <div class="card"><div class="emoji">📈</div><h3>Reports eat your time</h3><p>Numbers from different tools, copied by hand every week. Get one clear report in your inbox every morning, with what to do next.</p></div>
+  </div>
+</div></section>
+
+<section id="demos"><div class="wrap">
+  <h2>Live demos</h2>
+  <p class="sub">These are the real workflows, connected to a demo server. The companies are fictional, the automation is not.</p>
+  <div id="serverNote" class="note" style="margin:-20px 0 26px"></div>
+
+  <!-- DEMO 1 -->
+  <h3 style="font-size:21px;margin-top:10px">1. AI Lead Qualifier <span class="pill" style="font-size:12px">Roofing company</span></h3>
+  <p class="sub" style="margin-bottom:18px">A homeowner fills in the form. AI scores the lead, picks the right team and writes the first reply, in seconds.</p>
+  <div class="demo">
+    <form class="panel" id="leadForm">
+      <h4>You are the homeowner</h4>
+      <div class="row">
+        <div><label>Name</label><input name="name" value="Mike Johnson" required></div>
+        <div><label>ZIP code</label><input name="zip" value="75201" required></div>
+      </div>
+      <div class="row">
+        <div><label>What do you need?</label>
+          <select name="service"><option>Roof repair</option><option>Full roof replacement</option><option>Storm / hail damage</option><option>Inspection</option><option>Commercial roof</option></select></div>
+        <div><label>Is water leaking now?</label>
+          <select name="leaking"><option>No</option><option>Yes</option></select></div>
+      </div>
+      <div class="row">
+        <div><label>Do you own the property?</label>
+          <select name="owner"><option>Yes</option><option>No, I rent</option></select></div>
+        <div><label>Insurance claim?</label>
+          <select name="insurance"><option>No</option><option>Yes</option><option>Not sure</option></select></div>
+      </div>
+      <label>Tell us about your roof</label>
+      <textarea name="message">Hail storm last week, a few shingles are missing and I see a water stain on the ceiling.</textarea>
+      <button class="btn" style="margin-top:16px;width:100%">Send request</button>
+    </form>
+    <div class="panel result" id="leadResult"><h4>What the business gets</h4><div class="empty">Fill in the form and press "Send request".</div></div>
+  </div>
+  <div class="flow"><span>Form</span><span>→ duplicate check</span><span>→ AI score</span><span>→ tier & team</span><span>→ saved to table</span><span>→ AI reply email</span><span>→ team alert</span></div>
+  <p class="note"><a href="https://github.com/vigani97/n8n-roofing-lead-qualifier" target="_blank">See the workflow on GitHub →</a></p>
+
+  <!-- DEMO 2 -->
+  <h3 style="font-size:21px;margin-top:60px">2. AI Ad Comment Manager <span class="pill" style="font-size:12px">Skincare brand</span></h3>
+  <p class="sub" style="margin-bottom:18px">Write a comment like a real customer would under a Facebook ad. AI sorts it and drafts a reply using only the brand's FAQ.</p>
+  <div class="demo">
+    <form class="panel" id="commentForm">
+      <h4>You are the customer</h4>
+      <label>Which ad?</label>
+      <select name="ad_name"><option>Holiday Glow Bundle | 25% Off</option><option>Vitamin C Glow | Before/After</option><option>Calm Barrier Serum | UGC Testimonial</option></select>
+      <label>Your comment</label>
+      <textarea name="message">Do you ship to Canada? And is it safe for sensitive skin?</textarea>
+      <div class="note">Try: "this is a scam", "ordered 3 weeks ago, still nothing", "love it!!", "what is this even selling?"</div>
+      <button class="btn" style="margin-top:16px;width:100%">Post comment</button>
+    </form>
+    <div class="panel result" id="commentResult"><h4>What the social media manager gets</h4><div class="empty">Write a comment and press "Post comment".</div></div>
+  </div>
+  <div class="flow"><span>New comments every 15 min</span><span>→ AI category</span><span>→ reply from FAQ</span><span>→ saved</span><span>→ one alert email</span><span>→ daily per-ad report</span></div>
+  <p class="note"><a href="https://github.com/vigani97/n8n-ai-ad-comment-manager" target="_blank">See the workflow on GitHub →</a></p>
+
+  <!-- DEMO 3 -->
+  <h3 style="font-size:21px;margin-top:60px">3. Meta Ads AI Report <span class="pill" style="font-size:12px">E-commerce</span></h3>
+  <p class="sub" style="margin-bottom:18px">Every morning: ad data in, KPIs calculated, AI explains what happened and what to do today.</p>
+  <div class="demo">
+    <div class="panel">
+      <h4>The morning report</h4>
+      <p style="font-size:14px;color:var(--muted)">In real life this runs by itself at 8:00. Here you can start it with a button.</p>
+      <button class="btn" id="reportBtn" style="margin-top:18px;width:100%">Generate today's report</button>
+      <div class="flow"><span>Every morning</span><span>→ Meta ads data</span><span>→ KPIs</span><span>→ AI analysis</span><span>→ email</span></div>
+    </div>
+    <div class="panel result" id="reportResult"><h4>What the owner reads with coffee</h4><div class="empty">Press "Generate today's report".</div></div>
+  </div>
+  <p class="note"><a href="https://github.com/vigani97/n8n-meta-ads-ai-report" target="_blank">See the workflow on GitHub →</a></p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How I work</h2>
+  <p class="sub">Simple, and you always know what you're paying for.</p>
+  <div class="steps">
+    <div><b>1. Free call</b><p>We find the task that costs you the most time or money.</p></div>
+    <div><b>2. Fixed plan</b><p>What it does, what it connects to, a fixed price and a deadline.</p></div>
+    <div><b>3. Build & test</b><p>Built on your real tools, tested with your real data.</p></div>
+    <div><b>4. Handover</b><p>Video walkthrough, documentation, and error alerts so nothing fails silently.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <p style="margin:12px 0;color:#334155">I'm Vigan, a computer engineer and Meta ads specialist. I've run paid ads for companies in Germany, Italy and the Balkans, so I know where businesses lose leads and time.</p>
+    <p style="color:#334155">Now I build the automations I always wished my clients had: lead handling, customer messages and reporting, with AI where it helps and a human where it matters.</p>
+  </div>
+  <div class="card">
+    <h3>Tools I use</h3>
+    <p style="margin-top:8px">n8n · OpenAI / Groq / Claude · Meta Ads API · Google Sheets · HubSpot · Gmail / SMTP · WhatsApp Cloud API · webhooks & REST APIs · JavaScript</p>
+    <p style="margin-top:14px"><a href="https://github.com/vigani97" target="_blank">GitHub →</a> &nbsp; <a href="https://www.linkedin.com/in/viganibrahimii" target="_blank">LinkedIn →</a></p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="cta">
+    <h2>Which task costs you the most time?</h2>
+    <p>Book a free 20-minute call. You'll leave with a clear plan, even if we don't work together.</p>
+    <a class="btn" id="bookLink" href="#" target="_blank">Book a free call</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Vigan Ibrahimi · Demo companies (Ironridge Roofing Co., Lumi Skin) are fictional.</footer>
+
+<script>
+/* ===== SETTINGS: fill these in once the demo server is online ===== */
+const CONFIG = {
+  leadUrl:    "",   // n8n webhook for the lead demo, e.g. https://your-space.hf.space/webhook/demo-lead
+  commentUrl: "",   // n8n webhook for the comment demo
+  reportUrl:  "",   // n8n webhook for the report demo
+  bookingUrl: "https://cal.com/"  // your Cal.com link
+};
+/* ================================================================== */
+
+document.getElementById('bookLink').href = CONFIG.bookingUrl;
+const live = CONFIG.leadUrl || CONFIG.commentUrl || CONFIG.reportUrl;
+document.getElementById('serverNote').innerHTML = live
+  ? '🟢 Demo server online. If it was sleeping, the first test can take up to a minute.'
+  : '🟡 Showing example results while the live demo server is being set up.';
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const loading = (el, text) => el.innerHTML = el.querySelector('h4').outerHTML + `<div class="empty"><span class="spin"></span>${text}</div>`;
+
+async function callDemo(url, body, fallback) {
+  if (!url) { await new Promise(r => setTimeout(r, 1400)); return { ...fallback(body), _sample: true }; }
+  try {
+    const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 75000);
+    const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctrl.signal });
+    if (!r.ok) throw new Error(r.status);
+    return await r.json();
+  } catch (e) { return { ...fallback(body), _sample: true }; }
+}
+const sampleNote = d => d._sample ? '<p class="note">Example result. The live demo server is offline right now.</p>' : '<p class="note">Live result from the real workflow.</p>';
+
+/* ---- Demo 1: lead ---- */
+const tierColor = { emergency: 'var(--bad)', hot: 'var(--ok)', insurance: 'var(--brand)', commercial: 'var(--brand)', service: 'var(--warn)', cold: 'var(--muted)', disqualified: 'var(--muted)' };
+function leadSample(b) {
+  if (b.owner.startsWith('No')) return { score: 2, tier: 'disqualified', team: 'None (renter)', respond_within: 'n/a',
+    reply: `Hi ${b.name.split(' ')[0]},\n\nThanks for reaching out. Since you rent, the property owner or landlord needs to request the roof work. Feel free to share our number with them: (214) 555-0100.\n\nIronridge Roofing Co.` };
+  if (b.leaking === 'Yes') return { score: 10, tier: 'emergency', team: 'Emergency crew', respond_within: '15 minutes',
+    reply: `Hi ${b.name.split(' ')[0]},\n\nWe got your request and an active leak is our top priority. Our emergency crew will call you within 15 minutes to arrange a temporary tarp and an inspection.\n\nIf water is near electrics, switch off power to that area.\n\nIronridge Roofing Co. | (214) 555-0100` };
+  if (b.insurance === 'Yes' || b.service.startsWith('Storm')) return { score: 8, tier: 'insurance', team: 'Insurance claims team', respond_within: '2 hours',
+    reply: `Hi ${b.name.split(' ')[0]},\n\nSorry to hear about the storm damage. Our insurance team will call you within 2 hours to book a free inspection and help document the damage for your claim.\n\nIronridge Roofing Co. | (214) 555-0100` };
+  if (b.service.startsWith('Commercial')) return { score: 8, tier: 'commercial', team: 'Commercial team', respond_within: '4 hours',
+    reply: `Hi ${b.name.split(' ')[0]},\n\nThanks for your commercial roofing request. Our commercial estimator will contact you today to schedule a site visit.\n\nIronridge Roofing Co. | (214) 555-0100` };
+  return { score: 7, tier: 'hot', team: 'Residential sales', respond_within: '1 hour',
+    reply: `Hi ${b.name.split(' ')[0]},\n\nThanks for contacting Ironridge Roofing. A project advisor will call you within the hour to book your free estimate.\n\nIronridge Roofing Co. | (214) 555-0100` };
+}
+document.getElementById('leadForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'); btn.disabled = true;
+  const out = document.getElementById('leadResult'); loading(out, 'AI is scoring the lead…');
+  const body = Object.fromEntries(new FormData(e.target));
+  const d = await callDemo(CONFIG.leadUrl, body, leadSample);
+  const c = tierColor[d.tier] || 'var(--muted)';
+  out.innerHTML = `<h4>What the business gets</h4>
+    <div style="display:flex;align-items:center;gap:16px;margin-bottom:8px">
+      <div class="score" style="color:${c}">${esc(d.score)}<span style="font-size:18px;color:var(--muted)">/10</span></div>
+      <span class="tag" style="background:${c};color:#fff">${esc(d.tier)}</span></div>
+    <div class="kv"><span>Sent to</span><b>${esc(d.team)}</b></div>
+    <div class="kv"><span>Respond within</span><b>${esc(d.respond_within)}</b></div>
+    <div class="reply"><b>Email sent to the homeowner:</b>\n\n${esc(d.reply)}</div>${sampleNote(d)}`;
+  btn.disabled = false;
+});
+
+/* ---- Demo 2: comment ---- */
+const catColor = { question: 'var(--brand)', hesitant: 'var(--warn)', negative: 'var(--bad)', positive: 'var(--ok)', confused: '#7c3aed', spam: 'var(--muted)', other: 'var(--muted)' };
+function commentSample(b) {
+  const m = b.message.toLowerCase();
+  if (/scam|fake|never again|broke me out|still nothing|not arrived|refund|worst/.test(m)) return { category: 'negative', sentiment: 'negative', summary: 'Customer complaint that needs a fast, private follow-up', objection: /arriv|nothing|deliver/.test(m) ? 'delivery problem' : 'trust',
+    suggested_reply: "We're really sorry about this. Please send us a private message or email hello@lumiskin.example with your order number and we'll sort it out today. You're also covered by our 30-day money-back guarantee." };
+  if (/love|amazing|best|obsessed|great/.test(m)) return { category: 'positive', sentiment: 'positive', summary: 'Happy customer praising the product', objection: '', suggested_reply: "Thank you so much! We're so happy you love it 💛" };
+  if (/what is this|don.?t get|confus|selling/.test(m)) return { category: 'confused', sentiment: 'neutral', summary: "Doesn't understand what the ad is selling", objection: '', suggested_reply: "Hi! Lumi Skin makes gentle skincare: our Calm Barrier Serum ($34) and Vitamin C Glow ($29). Happy to help you pick one!" };
+  if (/expensive|price|worth|not sure/.test(m)) return { category: 'hesitant', sentiment: 'neutral', summary: 'Interested but unsure about price or results', objection: 'price', suggested_reply: "Totally fair! You can try it risk-free with our 30-day money-back guarantee, and shipping is free on orders over $50." };
+  return { category: 'question', sentiment: 'neutral', summary: 'Asks about shipping and sensitive skin before buying', objection: 'shipping',
+    suggested_reply: "Yes, we ship to Canada in 4-7 business days, free on orders over $50! For sensitive skin, our Calm Barrier Serum is the gentlest option. Send us a message and we'll help you choose." };
+}
+document.getElementById('commentForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'); btn.disabled = true;
+  const out = document.getElementById('commentResult'); loading(out, 'AI is reading the comment…');
+  const body = Object.fromEntries(new FormData(e.target));
+  const d = await callDemo(CONFIG.commentUrl, body, commentSample);
+  const c = catColor[d.category] || 'var(--muted)';
+  const urgent = ['question', 'hesitant', 'negative'].includes(d.category);
+  out.innerHTML = `<h4>What the social media manager gets</h4>
+    <span class="tag" style="background:${c};color:#fff">${esc(d.category)}</span>
+    <span class="tag" style="background:#e2e8f0;margin-left:6px">${urgent ? 'needs a reply' : 'no alert'}</span>
+    <div class="kv" style="margin-top:12px"><span>Summary</span><b style="text-align:right;max-width:65%">${esc(d.summary)}</b></div>
+    <div class="kv"><span>Sentiment</span><b>${esc(d.sentiment)}</b></div>
+    <div class="kv"><span>Objection</span><b>${esc(d.objection || '-')}</b></div>
+    ${d.suggested_reply ? `<div class="reply"><b>Suggested reply:</b>\n${esc(d.suggested_reply)}</div>` : ''}
+    ${urgent ? '<p style="margin-top:12px"><span class="btn" style="background:#111827;font-size:13px;padding:7px 12px">Reply on Facebook →</span></p>' : ''}${sampleNote(d)}`;
+  btn.disabled = false;
+});
+
+/* ---- Demo 3: report ---- */
+function reportSample() {
+  return {
+    headline: 'Spend is steady, but one campaign is wasting 30% of the budget.',
+    summary: 'Prospecting is profitable at a 3.4 ROAS. The broad retargeting campaign has a CPA twice the target and should be paused or rebuilt today.',
+    rows: [
+      ['Prospecting | UGC', '$412', '3.4', '$21', 'scale'],
+      ['Retargeting | Broad', '$238', '1.1', '$58', 'fix'],
+      ['Holiday Bundle', '$305', '2.8', '$26', 'keep']
+    ],
+    actions: ['Move $100/day from Broad Retargeting to UGC Prospecting', 'Replace the 14-day-old creative in Retargeting (frequency 4.2)', 'Test the bundle offer as a new prospecting ad']
+  };
+}
+document.getElementById('reportBtn').addEventListener('click', async e => {
+  const btn = e.target; btn.disabled = true;
+  const out = document.getElementById('reportResult'); loading(out, 'Pulling ad data and asking AI…');
+  const d = await callDemo(CONFIG.reportUrl, {}, reportSample);
+  const col = { scale: 'var(--ok)', keep: 'var(--brand)', fix: 'var(--bad)' };
+  out.innerHTML = `<h4>What the owner reads with coffee</h4>
+    <p style="font-weight:700;margin-bottom:6px">${esc(d.headline)}</p>
+    <p style="font-size:14px;color:#334155;margin-bottom:12px">${esc(d.summary)}</p>
+    <table><tr><th>Campaign</th><th>Spend</th><th>ROAS</th><th>CPA</th><th>Verdict</th></tr>
+    ${(d.rows || []).map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td><b style="color:${col[r[4]] || 'inherit'};text-transform:uppercase;font-size:12px">${esc(r[4])}</b></td></tr>`).join('')}</table>
+    <p style="font-weight:700;margin:14px 0 6px;font-size:14px">Do today:</p>
+    <ul style="padding-left:18px;font-size:14px">${(d.actions || []).map(a => `<li>${esc(a)}</li>`).join('')}</ul>${sampleNote(d)}`;
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>
